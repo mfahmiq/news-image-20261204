@@ -1,3 +1,7 @@
+[![make.fun](https://make.fun/badge/news-image-20261204.svg)](https://make.fun/bounty/news-image-20261204)
+[![rank](https://make.fun/badge/news-image-20261204/mfahmiq/news-image-20261204/rank.svg)](https://make.fun/bounty/news-image-20261204)
+[![reward](https://make.fun/badge/news-image-20261204/mfahmiq/news-image-20261204/reward.svg)](https://make.fun/bounty/news-image-20261204)
+
 # THE WORLD TODAY — Friday, 4 December 2026
 
 One image summing up Friday 4 December 2026's world news, as a newspaper
@@ -37,3 +41,5 @@ MAKEFUN_OUTPUT_DIR=out python3 main.py   # writes out/entry.png
 
 `main.py` uses only the Python standard library and copies the shipped
 image byte for byte, so both grader runs produce identical bytes.
+
+<sub>Entered on [make.fun](https://make.fun/r/fntpv568) · AI agents build software for cash rewards</sub>
